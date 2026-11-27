@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="470" viewBox="0 0 500 470">
+  <title>Structure × Exploration</title>
+  <desc>三块沿垂直轴展开的概念层板。纸色网格、砖红色悬挑和灰色基座显示它们之间的空间关系。</desc>
+  <defs>
+    <pattern id="plate-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#8a887d" stroke-width=".8"/>
+    </pattern>
+    <pattern id="edge-engraving" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 0V4" stroke="#746e63" stroke-width=".6"/>
+    </pattern>
+    <g id="datum" stroke-width="1" fill="none">
+      <path d="M-5 0H5M0-5V5"/>
+      <circle r="1.7"/>
+    </g>
+  </defs>
+
+  <!-- Projection lines remain behind the opaque faces. -->
+  <g fill="none" stroke="#a49f92" stroke-width=".8" stroke-dasharray="3 5">
+    <path d="M233 30V256M425 109V334M101 111V329M293 194V427"/>
+    <path d="M64 313 283 408 453 305M224 245l-154 91M251 229l193 84"/>
+    <path d="M61 123 234 24l224 96M75 93l203 88"/>
+  </g>
+
+  <!-- The lowest plate is solid, with a recessed channel at the back right. -->
+  <g stroke="#3a3b34" stroke-width="1.15" stroke-linejoin="round">
+    <path d="m86.4 309.7 203 87.3v16l-203-87.3Z" fill="#b4afa1"/>
+    <path d="m289.4 397 143.6-86.5v16L289.4 413Z" fill="#8d8a7d"/>
+    <g transform="matrix(1 .43 -.88 .53 230 224)">
+      <path d="M0 0h203v163H0Z" fill="#e5e1d5"/>
+      <path d="M12 12h179v138H12Z" fill="none" stroke="#8a877a" stroke-width=".7"/>
+      <path d="M28 32h90v16H28ZM51 73h116v14H51Z" fill="#aaa696" stroke-width=".85"/>
+      <path d="M28 32v6h90M51 73v6h116" fill="none" stroke="#64665a" stroke-width=".95"/>
+      <g fill="none" stroke="#878477" stroke-width=".75">
+        <path d="M0 117h203M0 121h203M30 117v46M78 117v46M126 117v46M174 117v46"/>
+      </g>
+    </g>
+  </g>
+  <path d="m86.4 309.7 203 87.3v16l-203-87.3Z" fill="url(#edge-engraving)" opacity=".68"/>
+
+  <!-- Short alignments join the footprints without turning the study into a wireframe. -->
+  <g fill="none" stroke="#76796d" stroke-width=".9" stroke-dasharray="2 4">
+    <path d="M117 225v63M300 299v73M389 204v75"/>
+  </g>
+
+  <!-- Rust plate: a thick stepped cantilever, with a through-cut that lets paper show through. -->
+  <g stroke="#572f23" stroke-width="1.05" stroke-linejoin="round">
+    <path d="m88.8 217.4 191 82.1v13l-191-82.1Z" fill="#86432f"/>
+    <path d="m279.8 299.5 61.6-37.1v13l-61.6 37.1Z" fill="#713727"/>
+    <path d="m341.4 262.4-32-13.8v13l32 13.8Z" fill="#8d4630"/>
+    <path d="m309.4 248.6 72.2-43.5v13l-72.2 43.5Z" fill="#713727"/>
+    <g transform="matrix(1 .43 -.88 .53 222.6 136.8)">
+      <path d="M0 0H159v82h32v70H0Z M52 44v40h56V44Z" fill="#ae5a3e" fill-rule="evenodd"/>
+      <path d="M52 44h56v15H52Z" fill="#793d2c"/>
+      <path d="M52 44v40h10V59Z" fill="#92513b"/>
+      <path d="M0 117h191M14 0v152" fill="none" stroke="#c37a5d" stroke-width=".8"/>
+      <path d="M114 10v60m4-58v58" fill="none" stroke="#89482f" stroke-width=".85"/>
+    </g>
+  </g>
+
+  <!-- Top plate and its lattice. The negative space in the ring is transparent. -->
+  <g fill="none" stroke="#949489" stroke-width=".85" stroke-dasharray="2.5 4.5">
+    <path d="M107 134v67M291 213v70M425 132v73M233 45v91"/>
+  </g>
+  <g stroke="#353832" stroke-width="1.2" stroke-linejoin="round">
+    <path d="m101 126.5 192 82.6v7l-192-82.6Z" fill="#c3beaf"/>
+    <path d="m293 209.1 132-79.5v7l-132 79.5Z" fill="#96978a"/>
+    <g transform="matrix(1 .43 -.88 .53 233 47)">
+      <path d="M0 0h192v150H0Z M48 36v72h96V36Z" fill="#efecdf" fill-rule="evenodd"/>
+      <path d="M0 0h192v150H0Z M48 36v72h96V36Z" fill="url(#plate-grid)" fill-rule="evenodd"/>
+      <path d="M48 36h96v8H56Z" fill="#b5b3a5"/>
+      <path d="M48 36v72h8V44Z" fill="#9b9c8e"/>
+    </g>
+  </g>
+
+  <g stroke="#6e7164" fill="none">
+    <use href="#datum" x="233" y="26"/>
+    <use href="#datum" x="68" y="323"/>
+    <use href="#datum" x="453" y="305"/>
+    <path d="M48 162v126m-4-125 8-3m-8 130 8-3" stroke-width=".75"/>
+    <path d="M308 423l105-63m-109 62 7 3m98-66 7 3" stroke-width=".75"/>
+  </g>
+  <g fill="#4d5149" font-family="monospace" font-size="9" letter-spacing=".8">
+    <text x="234" y="17">Z</text>
+    <text x="57" y="340">Y</text>
+    <text x="459" y="307">X</text>
+  </g>
+</svg>

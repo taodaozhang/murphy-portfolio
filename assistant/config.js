@@ -1,0 +1,1 @@
+window.MURPHY_ASSISTANT=Object.freeze({apiBase:'https://ptulrfocemnmzsbvrntk.supabase.co',apiPath:'/functions/v1/murphy-assistant-v6/'});

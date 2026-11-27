@@ -1,93 +1,130 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-type="service" data-radius="sharp" data-buttons="arrow" data-motion>
 <head>
   <meta charset="UTF-8">
+  <meta name="page-type" content="service"><meta name="site-kind" content="other">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f4ef">
-  <meta name="description" content="王一行 Murphy 的个人主页，记录机械设计、科创项目实践与国际科学交流经历。">
-  <meta property="og:title" content="王一行 Murphy · 个人作品集">
-  <meta property="og:description" content="科创项目实践与国际科学交流经历。">
-  <title>王一行 Murphy · 个人作品集</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b594a'/%3E%3Cpath d='M14 46V18l18 20 18-20v28' fill='none' stroke='%23f6f4ef' stroke-width='5' stroke-linejoin='round'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css?v=4">
-  <script src="script.js?v=4" defer></script>
-  <link rel="stylesheet" href="feedback.css?v=4">
+  <meta name="theme-color" content="#F5F3EE">
+  <meta name="description" content="王一行 Murphy 的个人作品集。了解我在深圳科创学院的机械设计实践，以及新加坡国际科学青年论坛的交流经历。">
+  <meta property="og:title" content="王一行 Murphy · Structure × Exploration">
+  <meta property="og:description" content="从机械结构设计，到国际科学交流。王一行 Murphy 的个人作品集。">
+  <title>王一行 Murphy · Structure × Exploration</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2320221f'/%3E%3Cpath d='M12 46V18l18 17 17-17v28' fill='none' stroke='%23f5f3ee' stroke-width='5'/%3E%3Ccircle cx='54' cy='46' r='4' fill='%23cf8063'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/instrument-serif-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="feedback.css?v=6">
+  <link rel="stylesheet" href="assistant/avatar.css">
+  <link rel="stylesheet" href="redesign.css?v=6">
+  <script type="module" src="taste-moments/moments.js"></script>
+  <script src="script.js?v=6" defer></script>
   <script src="feedback-config.js" defer></script>
   <script src="feedback.js?v=4" defer></script>
+  <script src="assistant/config.js" defer></script>
+  <script type="module" src="assistant/avatar.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">跳转到主要内容</a>
   <header class="site-header">
     <div class="header-inner shell">
-      <a href="#home" class="wordmark" aria-label="王一行 Murphy，返回首页"><span class="monogram" aria-hidden="true">M<span>·</span></span><span>王一行 <span class="wordmark-en">Murphy</span></span></a>
-      <nav aria-label="主要导航">
+      <a class="wordmark" href="#home" aria-label="王一行 Murphy，返回首页" lang="en">Murphy<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>菜单 <span class="menu-icon" aria-hidden="true"></span></button>
+      <nav id="site-nav" aria-label="主要导航">
         <a href="#about">关于我</a>
-        <a href="#experience">实践与交流</a>
-        <a href="#contact" class="nav-contact">联系 <span aria-hidden="true">↗</span></a>
+        <a href="#experience">项目实践</a>
+        <a href="#isyf">国际交流</a>
+        <a href="#contact">联系 <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
-  <main id="main">
-    <section class="hero shell" id="home" aria-labelledby="hero-title">
-      <div class="hero-top"><p class="eyebrow">个人作品集 <span>/</span> PERSONAL PORTFOLIO</p><span class="edition">MURPHY WANG</span></div>
-      <div class="hero-composition">
-        <div class="hero-title-wrap">
-          <h1 id="hero-title"><span class="name-cn">王一行</span><span class="name-en">Murphy<span class="name-period">.</span></span></h1>
-        </div>
-        <div class="hero-aside" aria-hidden="true">
-          <div class="construction">
-            <svg viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="currentColor" stroke-opacity=".09"/></pattern></defs>
-              <rect width="320" height="320" fill="url(#grid)"/>
-              <circle cx="160" cy="160" r="119" stroke="currentColor" stroke-opacity=".2"/>
-              <circle cx="160" cy="160" r="83" stroke="currentColor" stroke-opacity=".45"/>
-              <ellipse cx="160" cy="160" rx="119" ry="44" transform="rotate(-40 160 160)" stroke="currentColor"/>
-              <ellipse cx="160" cy="160" rx="44" ry="119" transform="rotate(-40 160 160)" stroke="currentColor" stroke-opacity=".4"/>
-              <path d="M160 20v280M20 160h280M71 71l178 178" stroke="currentColor" stroke-opacity=".2" stroke-dasharray="3 5"/>
-              <path d="M151 160h18m-9-9v18M20 32V20h12m256 0h12v12M20 288v12h12m256 0h12v-12" stroke="currentColor"/>
-              <circle cx="251" cy="84" r="5" fill="currentColor"/>
-              <circle cx="160" cy="160" r="3" fill="currentColor"/>
-            </svg>
+  <main id="main" tabindex="-1">
+    <section class="hero" id="home" data-enter aria-labelledby="hero-title">
+      <div class="hero-inner shell">
+        <div class="hero-byline"><span class="byline-mark" aria-hidden="true"></span> 王一行 <span class="byline-slash" aria-hidden="true">/</span> <span lang="en">Murphy Wang</span></div>
+        <div class="hero-grid grid">
+          <div class="hero-type">
+            <h1 id="hero-title" lang="en"><span class="type-structure">Structure</span> <span class="type-explore"><span class="times">×</span> <em>Exploration</em></span></h1>
+            <p class="hero-intro">从机械结构设计，到国际科学交流。</p>
+            <p class="hero-school">天津大学香港理工大学深圳未来技术学院</p>
+            <a class="action-link hero-cta" href="#experience">查看项目与经历 <span aria-hidden="true">↘</span></a>
           </div>
-          <div class="diagram-caption"><span>STRUCTURE</span><span>×</span><span>EXPLORATION</span></div>
+          <figure class="hero-plate"><img src="structure-study.svg" width="500" height="470" fetchpriority="high" alt="三层几何板件以轴测视角垂直展开的概念构成图"></figure>
+        </div>
+        <div class="hero-baseline">
+          <span class="baseline-label" lang="en"><span class="baseline-qualifier">Personal </span>portfolio</span>
+          <a class="scroll-link" href="#about">向下浏览 <span aria-hidden="true">↓</span></a>
         </div>
       </div>
-      <div class="hero-bottom">
-        <div class="hero-copy"><p class="affiliation">天津大学香港理工大学<br class="desktop-break">深圳未来技术学院</p><p class="intro">这里记录我的科创项目实践<br class="mobile-break">与国际科学交流经历。</p></div>
-        <div class="hero-actions"><a class="button button-primary" href="#experience">查看我的项目与经历 <span aria-hidden="true">↓</span></a><a class="text-link" href="#contact">联系我 <span aria-hidden="true">↗</span></a></div>
+    </section>
+    <section class="about section-block" id="about" aria-labelledby="about-title">
+      <div class="shell">
+        <div class="section-topline"><span lang="en">Profile</span><span>关于我</span></div>
+        <div class="grid about-layout">
+          <h2 id="about-title" class="section-display" lang="en">About<em>.</em></h2>
+          <div class="bio"><p class="bio-lead">我是王一行<span class="bio-alias">（Murphy）</span>，<br>来自天津大学香港理工大学深圳未来技术学院。</p>
+            <p class="bio-note">关注机械设计，也珍视不同文化中的科学交流。</p>
+            <nav class="experience-index" aria-label="经历快捷导航">
+              <a href="#innox"><span class="ref-number">01</span><span>捕鱼达人 · 机械设计</span><span class="link-arrow" aria-hidden="true">↘</span></a>
+              <a href="#isyf"><span class="ref-number">02</span><span>新加坡 · ISYF</span><span class="link-arrow" aria-hidden="true">↘</span></a>
+            </nav>
+          </div>
+        </div>
       </div>
-      <div class="hero-rule"><span>机械设计 · 科创实践 · 国际交流</span><a href="#about">向下探索 <span aria-hidden="true">↓</span></a></div>
     </section>
-    <section class="about shell" id="about" aria-labelledby="about-title">
-      <div class="section-label"><span class="section-number">01 /</span><h2 id="about-title">关于我</h2><span class="english-label">ABOUT</span></div>
-      <p>我是王一行（Murphy），<br class="desktop-break">来自天津大学香港理工大学深圳未来技术学院。</p>
+    <section class="work section-block" id="experience" aria-labelledby="work-title">
+      <div class="shell">
+        <div class="section-topline"><span>01 <i>/</i> 科创项目</span><span>深圳</span></div>
+        <div class="chapter-heading"><h2 class="section-display" id="work-title" lang="en">Selected <em>work</em></h2><span class="chapter-cn">项目实践</span></div>
+        <article class="work-layout grid" id="innox" aria-labelledby="innox-title">
+          <figure class="experience-photo">
+            <div class="photo-frame" data-moment="picture-develops"><img src="innox.jpg" srcset="innox-600.jpg 600w, innox-960.jpg 960w, innox.jpg 1280w" sizes="(max-width: 760px) 90vw, (max-width: 1422px) 52vw, 734px" width="1280" height="960" loading="lazy" decoding="async" alt="王一行在深圳科创学院标识旁留影"></div>
+            <figcaption>在深圳科创学院留影。</figcaption>
+          </figure>
+          <div class="project-copy">
+            <p class="institution">深圳科创学院</p>
+            <h3 id="innox-title">捕鱼达人</h3>
+            <p class="entry-text">我在深圳科创学院参与并完成了“捕鱼达人”项目，主要负责机械车的设计与搭建。</p>
+            <div class="contribution"><h4>我负责的工作</h4>
+              <dl><div><dt>设计</dt><dd>负责机械车的机械设计</dd></div><div><dt>优化</dt><dd>参与结构优化，完善机械车结构</dd></div><div><dt>搭建</dt><dd>负责机械车的结构搭建</dd></div></dl>
+            </div>
+            <a class="action-link" href="https://www.innoxsz.com/" target="_blank" rel="noopener noreferrer">访问深圳科创学院官网 <span aria-hidden="true">↗</span><span class="sr-only">（新窗口打开）</span></a>
+          </div>
+        </article>
+      </div>
     </section>
-    <section class="experiences shell" id="experience" aria-labelledby="experience-title">
-      <div class="section-heading"><div><p class="eyebrow">SELECTED EXPERIENCES</p><h2 id="experience-title">项目实践<span class="ampersand">&</span><br class="mobile-break">国际交流</h2></div><span class="experience-count">02 ENTRIES</span></div>
-      <nav class="experience-index" aria-label="经历快捷导航">
-        <a href="#innox"><span>01 / 科创项目</span><strong>捕鱼达人 · 机械设计</strong><span aria-hidden="true">↘</span></a>
-        <a href="#isyf"><span>02 / 国际交流</span><strong>新加坡 · ISYF</strong><span aria-hidden="true">↘</span></a>
-      </nav>
-      <article class="experience" id="innox" aria-labelledby="innox-title">
-        <figure class="experience-photo"><img src="innox.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="王一行在深圳科创学院标识旁留影"><figcaption><span>01 / 深圳</span><span>在深圳科创学院留影</span></figcaption></figure>
-        <div class="experience-info"><div class="entry-kicker"><span>01</span><span>科创项目 / ENGINEERING</span></div><p class="institution">深圳科创学院</p><h3 id="innox-title">“捕鱼达人”<br>项目实践</h3><p class="experience-description">在深圳科创学院的“捕鱼达人”项目中，我负责机械设计、结构优化与结构搭建，参与完成项目。</p><div class="contribution"><h4>我负责的工作</h4><dl>
-          <div><dt>设计</dt><dd>负责机械车的机械设计。</dd></div>
-          <div><dt>优化</dt><dd>参与结构优化，完善机械车结构。</dd></div>
-          <div><dt>搭建</dt><dd>负责机械车的结构搭建。</dd></div>
-        </dl></div><a class="external-link" href="https://www.innoxsz.com/" target="_blank" rel="noopener noreferrer">访问深圳科创学院官网 <span aria-hidden="true">↗</span><span class="sr-only">（新窗口打开）</span></a></div>
-      </article>
-      <article id="isyf" class="experience experience-second" aria-labelledby="isyf-title">
-        <figure class="experience-photo"><img src="isyf.jpg" width="1702" height="1276" loading="lazy" decoding="async" alt="王一行在 ISYF 活动期间与 Duncan Haldane 教授及其他参与者合影"><figcaption><span>02 / 新加坡</span><span>与2016年诺贝尔物理学奖得主<br>Duncan Haldane 教授合影</span></figcaption></figure>
-        <div class="experience-info"><div class="entry-kicker"><span>02</span><span>国际交流 / EXCHANGE</span></div><p class="institution">华侨中学 · 新加坡</p><h3 id="isyf-title">国际科学<br>青年论坛<span class="title-abbr">ISYF</span></h3><p class="experience-description">我曾以学生代表身份赴新加坡，参加由华侨中学举办的国际科学青年论坛（ISYF）。</p><p class="forum-name" lang="en">International Science<br>Youth Forum</p><a class="external-link" href="https://isyf.hci.edu.sg/" target="_blank" rel="noopener noreferrer">访问 ISYF 官网 <span aria-hidden="true">↗</span><span class="sr-only">（新窗口打开）</span></a></div>
-      </article>
+    <section class="journey section-block" id="isyf" aria-labelledby="journey-title">
+      <div class="shell">
+        <div class="section-topline"><span>02 <i>/</i> 国际交流</span><span>新加坡</span></div>
+        <div class="chapter-heading"><h2 class="section-display" id="journey-title" lang="en">Journey<em>.</em></h2><span class="chapter-cn">科学交流</span></div>
+        <article class="journey-layout grid" aria-labelledby="isyf-title">
+          <div class="journey-copy">
+            <p class="institution">新加坡 · 华侨中学</p><h3 id="isyf-title">国际科学<br>青年论坛</h3>
+            <p class="forum-name" lang="en">International Science Youth Forum <span>(ISYF)</span></p>
+            <p class="entry-text">我以学生代表身份赴新加坡，参加由华侨中学举办的国际科学青年论坛。</p>
+            <a class="action-link" href="https://isyf.hci.edu.sg/" target="_blank" rel="noopener noreferrer">访问 ISYF 官网 <span aria-hidden="true">↗</span><span class="sr-only">（新窗口打开）</span></a>
+          </div>
+          <figure class="experience-photo"><div class="photo-frame"><img src="isyf.jpg" srcset="isyf-600.jpg 600w, isyf-960.jpg 960w, isyf.jpg 1702w" sizes="(max-width: 760px) 90vw, (max-width: 1422px) 52vw, 734px" width="1702" height="1276" loading="lazy" decoding="async" alt="王一行在 ISYF 活动期间与 Duncan Haldane 教授及其他参与者合影"></div><figcaption>论坛期间，与 2016 年诺贝尔物理学奖得主 Duncan Haldane 教授合影。</figcaption></figure>
+        </article>
+      </div>
     </section>
-    <section class="contact" id="contact" aria-labelledby="contact-title"><div class="shell contact-inner"><div><p class="eyebrow">GET IN TOUCH</p><h2 id="contact-title">保持联系<span aria-hidden="true">↗</span></h2><p>如希望进一步了解我的项目实践与科学交流经历，<br class="desktop-break">欢迎与我联系。</p></div><div class="contact-actions"><a class="phone-link" href="tel:17818485538"><span class="phone-label">电话 / PHONE</span><span class="phone-number">178 1848 5538 <span aria-hidden="true">↗</span></span></a><button class="copy-phone" type="button" hidden>复制电话号码 <span aria-hidden="true">↗</span></button><p id="copy-status" class="copy-status" role="status" aria-live="polite"></p></div></div></section>
+    <section class="contact section-block" id="contact" aria-labelledby="contact-title">
+      <div class="shell">
+        <div class="section-topline"><span lang="en">Contact</span><span>联系我</span></div>
+        <div class="contact-grid grid"><div class="contact-title-wrap"><h2 id="contact-title">一起交流<em>。</em></h2><p>如果你想聊聊机械设计、项目实践或科学交流，欢迎联系我。</p></div>
+          <div class="contact-actions"><span class="phone-label">电话 <i>/</i> <span lang="en">Phone</span></span>
+            <a class="phone-link" href="tel:17818485538">178 1848 5538 <span aria-hidden="true">↗</span></a>
+            <div class="contact-tools"><button class="copy-phone contact-tool" type="button" hidden>复制号码 <span aria-hidden="true">⧉</span></button>
+              <button class="feedback-launch contact-tool" type="button" aria-haspopup="dialog" aria-controls="feedback-dialog" hidden>给我反馈 <span aria-hidden="true">↗</span></button></div>
+            <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer shell"><a class="footer-name" href="#home">王一行 <span>Murphy</span></a><span>© <span id="year">2026</span> · 个人作品集 · V4</span><a class="back-top" href="#home">回到顶部 <span aria-hidden="true">↑</span></a></footer>
+  <footer class="site-footer"><div class="footer-inner shell"><a href="#home" class="footer-name">Murphy<span>.</span></a><span>© <span id="year">2026</span> 王一行 · 个人作品集 V6</span><a class="back-top" href="#home">回到顶部 <span aria-hidden="true">↑</span></a></div></footer>
 
-  <button class="feedback-launch" type="button" aria-haspopup="dialog" aria-controls="feedback-dialog" hidden><span aria-hidden="true">↗</span> 给我反馈</button>
   <dialog id="feedback-dialog" aria-labelledby="feedback-title" aria-describedby="feedback-intro">
-    <div class="feedback-heading"><p class="eyebrow">A NOTE FOR MURPHY / V4</p><button class="feedback-close" type="button" aria-label="关闭反馈表单">×</button></div>
+    <div class="feedback-heading"><p class="eyebrow">A NOTE FOR MURPHY</p><button class="feedback-close" type="button" aria-label="关闭反馈表单">×</button></div>
     <h2 id="feedback-title">让这里变得更好<span aria-hidden="true">.</span></h2>
     <p id="feedback-intro">哪一处不够清楚，或不方便使用？<br>请写明位置和具体情况，帮助我定位问题。</p>
     <p class="feedback-privacy">反馈不会公开，仅供我在后台查看。不需要填写真实姓名。</p>
@@ -108,7 +145,7 @@
       </fieldset>
     </form>
     <div id="feedback-success" hidden><p>谢谢你愿意花时间，帮助我改进这个主页。</p><button class="text-link feedback-again" type="button">再写一条 ↗</button></div>
-    <p class="feedback-version">网站版本 V4 · 提交时自动记录</p>
+    <p class="feedback-version">提交时自动记录反馈时间</p>
   </dialog>
   <noscript><p class="shell feedback-noscript">反馈表单需要启用 JavaScript；你仍可通过上方电话与我联系。</p></noscript>
 </body>
